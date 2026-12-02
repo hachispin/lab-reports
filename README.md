@@ -2,7 +2,7 @@
 
 > [!NOTE]  
 > This has been archived. Graphs are plotted with
-> (this)[https://github.com/hachispin/scripts/blob/main/plot_graph.py] instead.
+> [this](https://github.com/hachispin/scripts/blob/main/plot_graph.py) instead.
 
 This repository is used to store any programs used for my A-level Physics practicals.
 
